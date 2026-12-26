@@ -24,7 +24,7 @@ Laptop prices depend on many things at once: brand, processor, memory, storage, 
 
 ### Highlights
 
-- **One pipeline from raw input to price.** Imputation, scaling, encoding and the model are saved together, so the app sends raw values and never repeats preprocessing by hand.
+- **One pipeline from raw input to price.** Imputation, scaling, encoding and the model are saved together, so the app sends raw values and never repeats  preprocessing by hand.
 - **No data leakage.** The data is split before anything is fitted, and preprocessing is refitted inside every cross-validation fold.
 - **Honest evaluation.** The test set is scored once, after tuning is finished.
 - **The form builds itself.** Its fields come from the schema saved during training.
