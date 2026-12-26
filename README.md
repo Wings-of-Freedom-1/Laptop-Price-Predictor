@@ -124,9 +124,11 @@ The full product name is removed because it is unique to each laptop and would n
 
 That is 12 combinations across 5 folds, or 60 fits, compared by RMSE.
 
-### Why this avoids leakage
+### Why This Prevents Data Leakage
 
-If the median or the scaling were calculated on the full dataset, information from the test laptops would reach the training step and the score would look better than it is. Because preprocessing sits **inside** the pipeline, each fold learns it only from its own training part.
+Calculating the median or scaling values using the entire dataset would allow information from the test laptops to influence the training process, resulting in overly optimistic evaluation scores.
+
+By keeping preprocessing steps inside the pipeline, each cross-validation fold calculates its own median and scaling parameters using only its training data. This ensures that validation data remains unseen during preprocessing and produces a more reliable performance evaluation.
 
 ### What drives the price
 
